@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dne02xrv2rlku"]
+
+[ext_resource type="PackedScene" uid="uid://drgeyun05sb8b" path="res://levels/background.tscn" id="1_bt44k"]
+[ext_resource type="PackedScene" uid="uid://4emdclri8irs" path="res://objects/block.tscn" id="2_kx6l7"]
+[ext_resource type="PackedScene" uid="uid://cehev5l51ukrw" path="res://objects/light.tscn" id="3_bt44k"]
+
+[node name="Level1" type="Node2D" unique_id=1262390583]
+
+[node name="Background" parent="." unique_id=189999337 instance=ExtResource("1_bt44k")]
+
+[node name="Block" parent="." unique_id=436532155 instance=ExtResource("2_kx6l7")]
+position = Vector2(735, 565)
+
+[node name="Light" parent="." unique_id=1151251015 instance=ExtResource("3_bt44k")]
+position = Vector2(729, 662)

@@ -12,7 +12,18 @@ config_version=5
 
 config/name="Shadow Puzzle"
 config/features=PackedStringArray("4.6", "GL Compatibility")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/image="uid://c1xvn136atr0r"
 config/icon="res://icon.svg"
+
+[autoload]
+
+SceneSwitcher="*uid://rgc1ul4y80va"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
 
 [physics]
 
@@ -23,3 +34,4 @@ config/icon="res://icon.svg"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(1, 1, 1, 1)
